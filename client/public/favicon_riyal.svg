@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Vire logo">
+  <defs>
+    <!-- Purple to blue gradient -->
+    <linearGradient id="vireGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C53FF"/>
+      <stop offset="100%" stop-color="#1CA4FF"/>
+    </linearGradient>
+
+    <!-- Cutout mask to make the inner circle transparent (shows page bg through) -->
+    <mask id="markMask">
+      <!-- Full canvas visible -->
+      <rect x="0" y="0" width="256" height="256" fill="white"/>
+      <!-- Knock out the inner circle -->
+      <circle cx="120" cy="116" r="26" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- Logo mark: rounded speech-bubble / pin shape -->
+  <path fill="url(#vireGradient)" mask="url(#markMask)"
+        d="M128,20
+           C77,20 36,61 36,112
+           c0,41 23,76 58,92
+           c6,3 10,9 9,16
+           l-2,21 c-1,8 7,14 14,10
+           c20-11 37-26 50-44
+           c32-9 55-40 55-75
+           C220,61 179,20 128,20z" />
+
+  <!-- Small circular “eye/dot” inside (solid to keep visibility at small sizes) -->
+  <circle cx="120" cy="116" r="12" fill="white"/>
+</svg>
